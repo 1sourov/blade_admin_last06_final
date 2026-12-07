@@ -1,0 +1,6 @@
+{
+  "name": "BLADE ADMIN PANEL",
+  "description": "Real Supabase-connected Admin Control Panel for short-video and social-video Android applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
